@@ -103,6 +103,21 @@ Step 10: Default Username And Password For Admin Is "admin@gmail.com" And "admin
 
 Step 11: The default Username And Password For User Is "guest@gmail.com" And "guest"
 
+### ========== Running The Project with maven and Jetty ==========
+
+Step 0: Set up the database and gmail app password as mentioned in the above sections.
+
+Step 1: Run maven clean install to install all the dependencies.
+```
+    mvn clean install -DskipTests
+```
+
+Step 2: Run the jetty server with the following command
+```
+    mvn clean package jetty:run-war -DskipTests
+```
+Step 3: Check Running The Site At  [http://localhost:8080/shopping-cart/](http://localhost:8080/shopping-cart/)
+
 ## FAQ
 **Question:1** Unable to Connect to Database?
 
